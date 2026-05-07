@@ -1,0 +1,1 @@
+# practice-for-installing-mise
